@@ -39,7 +39,7 @@
     "style-loader": "^4.0.0",
     "web-ext": "^10.7.0",
     "webpack": "^5.107.2",
-    "webpack-cli": "^7.2.3"
+    "webpack-cli": "^8.0.0"
   },
   "resolutions": {
     "fx-runner@npm:1.6.0": "npm:1.7.0",
