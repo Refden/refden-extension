@@ -37,7 +37,7 @@
     "jsdom": "^26.1.0",
     "regenerator-runtime": "^0.13.5",
     "style-loader": "^4.0.0",
-    "web-ext": "^10.7.0",
+    "web-ext": "^10.10.0",
     "webpack": "^5.107.2",
     "webpack-cli": "^7.2.3"
   },
